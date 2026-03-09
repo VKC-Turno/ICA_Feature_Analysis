@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local outputs and caches
+output/
+.ipynb_checkpoints/
+
+# Data files (very large)
+data/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
